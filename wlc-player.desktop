@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=WLC Player
+Comment=Low Life style music player
+Exec=wlc-player
+Icon=wlc-player
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+StartupNotify=true
+StartupWMClass=wlc-player

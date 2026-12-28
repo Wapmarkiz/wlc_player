@@ -1,2 +1,3 @@
-# wlc_player
-wlc_player for linux ubuntu
+# WLC Player
+Low Life style music player для Ubuntu.
+Repo: https://github.com/Wapmarkiz/wlc_player
