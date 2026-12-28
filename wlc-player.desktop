@@ -1,10 +1,15 @@
 [Desktop Entry]
 Type=Application
+Version=1.0
 Name=WLC Player
-Comment=Low Life style music player
-Exec=wlc-player
-Icon=wlc-player
+Name[uk]=WLC Player
+Comment=Музичний плеєр з українськими радіостанціями
+Comment[en]=Music player with Ukrainian radio stations
+Exec=/usr/bin/python3 /home/mrmarkiz/music_player.py
+Path=/home/mrmarkiz
+Icon=/home/mrmarkiz/.local/share/icons/wlc-player.svg
 Terminal=false
-Categories=AudioVideo;Audio;Player;
 StartupNotify=true
-StartupWMClass=wlc-player
+StartupWMClass=WLC PLAYER
+Categories=AudioVideo;Audio;Player;Music;
+Keywords=music;radio;audio;player;музика;радіо;плеєр;

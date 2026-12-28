@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#3a3d45"/>
+      <stop offset="100%" stop-color="#181a1f"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ff4b1f"/>
+      <stop offset="55%" stop-color="#ff8c1a"/>
+      <stop offset="100%" stop-color="#f7c631"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="118" fill="url(#bg)" stroke="#ff8c1a" stroke-width="6"/>
+  <!-- радіохвилі -->
+  <circle cx="128" cy="82" r="5" fill="#f7c631"/>
+  <path d="M108 70 A22 22 0 0 1 108 94"  fill="none" stroke="#ff8c1a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M148 70 A22 22 0 0 0 148 94"  fill="none" stroke="#ff8c1a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M96 58 A38 38 0 0 1 96 106"   fill="none" stroke="#ff4b1f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M160 58 A38 38 0 0 0 160 106"  fill="none" stroke="#ff4b1f" stroke-width="6" stroke-linecap="round"/>
+  <!-- еквалайзер -->
+  <g fill="url(#bar)">
+    <rect x="76"  y="160" width="14" height="46" rx="7"/>
+    <rect x="98"  y="140" width="14" height="66" rx="7"/>
+    <rect x="120" y="120" width="14" height="86" rx="7"/>
+    <rect x="142" y="146" width="14" height="60" rx="7"/>
+    <rect x="164" y="128" width="14" height="78" rx="7"/>
+  </g>
+</svg>
